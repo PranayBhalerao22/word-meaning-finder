@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Word Meaning Finder",
+  "version": "1.0",
+  "description": "Find meaning of any selected word on a webpage",
+  "permissions": ["contextMenus", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
